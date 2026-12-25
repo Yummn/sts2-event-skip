@@ -9,8 +9,8 @@
 
 ### 本轮对应安装包
 
-- [手机 v0.113.0](https://github.com/Yummn/sts2-event-skip/releases/download/mobile-v113-pc-v111-20261117/EventSkip-0.1.0-Android-v113.0.zip)
-- [电脑 v0.111.0（尚未实机回归）](https://github.com/Yummn/sts2-event-skip/releases/download/mobile-v113-pc-v111-20261117/EventSkip-0.1.0-PC-v111.0.zip)
+- [手机 v0.113.0](https://github.com/Yummn/sts2-event-skip/releases/download/mobile-v113-pc-v111-20261117/%E8%B7%B3%E8%BF%87%E4%BA%8B%E4%BB%B6-0.1.0-%E6%89%8B%E6%9C%BA-v113.0.zip)
+- [电脑 v0.111.0（尚未实机回归）](https://github.com/Yummn/sts2-event-skip/releases/download/mobile-v113-pc-v111-20261117/%E8%B7%B3%E8%BF%87%E4%BA%8B%E4%BB%B6-0.1.0-%E7%94%B5%E8%84%91-v111.0.zip)
 
 以上只是本轮构建目标，其他游戏版本请查看相应历史发布；不能混装手机和电脑版。旧文档中的版本号、源码附件指引如与本节冲突，以本节及对应Release说明为准。
 
